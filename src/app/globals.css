@@ -229,11 +229,21 @@ main {
   font-size: 1.75rem;
 }
 
-.city-card dl {
+.city-card h2 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.city-card h2 a:hover {
+  color: var(--sea);
+  text-decoration: underline;
+}
+
+.city-facts {
   margin: 0;
 }
 
-.city-card dl div {
+.city-facts div {
   display: flex;
   justify-content: space-between;
   gap: 12px;
@@ -241,14 +251,36 @@ main {
   border-top: 1px solid var(--line);
 }
 
-.city-card dt {
+.city-facts dt {
   color: var(--muted);
 }
 
-.city-card dd {
+.city-facts dd {
   margin: 0;
   font-weight: 600;
   text-align: right;
+}
+
+.city-details {
+  max-width: 640px;
+}
+
+.city-details h1 {
+  margin: 16px 0 24px;
+}
+
+.city-details .city-facts {
+  margin-bottom: 24px;
+  font-size: 1.125rem;
+}
+
+.city-details p {
+  margin: 0 0 24px;
+  font-size: 1.125rem;
+}
+
+.back-link {
+  font-weight: 600;
 }
 
 @media (max-width: 760px) {

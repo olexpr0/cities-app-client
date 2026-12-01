@@ -4,6 +4,10 @@ export type SortOption = "default" | "name-asc" | "cost-asc" | "cost-desc";
 
 export const ALL_CONTINENTS = "all";
 
+export function getCityBySlug(cities: City[], slug: string) {
+  return cities.find((city) => city.slug === slug);
+}
+
 export function getContinents(cities: City[]) {
   return [...new Set(cities.map((city) => city.continent))];
 }

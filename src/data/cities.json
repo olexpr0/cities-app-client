@@ -11,7 +11,7 @@
   {
     "id": 2,
     "name": "Rzym",
-    "slug": "rzym",
+    "slug": "rome",
     "country": "Włochy",
     "continent": "Europa",
     "dailyCost": 420,
@@ -20,7 +20,7 @@
   {
     "id": 3,
     "name": "Paryż",
-    "slug": "paryz",
+    "slug": "paris",
     "country": "Francja",
     "continent": "Europa",
     "dailyCost": 600,
@@ -29,7 +29,7 @@
   {
     "id": 4,
     "name": "Lizbona",
-    "slug": "lizbona",
+    "slug": "lisbon",
     "country": "Portugalia",
     "continent": "Europa",
     "dailyCost": 380,
@@ -38,7 +38,7 @@
   {
     "id": 5,
     "name": "Praga",
-    "slug": "praga",
+    "slug": "prague",
     "country": "Czechy",
     "continent": "Europa",
     "dailyCost": 320,
@@ -65,7 +65,7 @@
   {
     "id": 8,
     "name": "Wiedeń",
-    "slug": "wieden",
+    "slug": "vienna",
     "country": "Austria",
     "continent": "Europa",
     "dailyCost": 480,
@@ -74,7 +74,7 @@
   {
     "id": 9,
     "name": "Tokio",
-    "slug": "tokio",
+    "slug": "tokyo",
     "country": "Japonia",
     "continent": "Azja",
     "dailyCost": 520,
@@ -92,7 +92,7 @@
   {
     "id": 11,
     "name": "Singapur",
-    "slug": "singapur",
+    "slug": "singapore",
     "country": "Singapur",
     "continent": "Azja",
     "dailyCost": 550,
@@ -110,7 +110,7 @@
   {
     "id": 13,
     "name": "Nowy Jork",
-    "slug": "nowy-jork",
+    "slug": "new-york",
     "country": "Stany Zjednoczone",
     "continent": "Ameryka Północna",
     "dailyCost": 900,
@@ -155,7 +155,7 @@
   {
     "id": 18,
     "name": "Kapsztad",
-    "slug": "kapsztad",
+    "slug": "cape-town",
     "country": "Republika Południowej Afryki",
     "continent": "Afryka",
     "dailyCost": 330,
@@ -164,7 +164,7 @@
   {
     "id": 19,
     "name": "Marrakesz",
-    "slug": "marrakesz",
+    "slug": "marrakesh",
     "country": "Maroko",
     "continent": "Afryka",
     "dailyCost": 230,
