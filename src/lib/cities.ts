@@ -2,12 +2,26 @@ import type { City } from "@/types/city";
 
 export type SortOption = "default" | "name-asc" | "cost-asc" | "cost-desc";
 
-export function filterCitiesByName(cities: City[], searchQuery: string) {
+export const ALL_CONTINENTS = "all";
+
+export function getContinents(cities: City[]) {
+  return [...new Set(cities.map((city) => city.continent))];
+}
+
+export function filterCities(
+  cities: City[],
+  searchQuery: string,
+  continent: string,
+) {
   const normalizedQuery = searchQuery.trim().toLowerCase();
 
-  return cities.filter((city) =>
-    city.name.toLowerCase().includes(normalizedQuery),
-  );
+  return cities.filter((city) => {
+    const matchesName = city.name.toLowerCase().includes(normalizedQuery);
+    const matchesContinent =
+      continent === ALL_CONTINENTS || city.continent === continent;
+
+    return matchesName && matchesContinent;
+  });
 }
 
 export function sortCities(cities: City[], sortOption: SortOption) {

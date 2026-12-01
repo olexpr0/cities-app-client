@@ -2,7 +2,13 @@
 
 import { useState } from "react";
 import CityCard from "@/components/CityCard";
-import { filterCitiesByName, sortCities, type SortOption } from "@/lib/cities";
+import {
+  ALL_CONTINENTS,
+  filterCities,
+  getContinents,
+  sortCities,
+  type SortOption,
+} from "@/lib/cities";
 import type { City } from "@/types/city";
 
 type CityListProps = {
@@ -11,10 +17,12 @@ type CityListProps = {
 
 export default function CityList({ cities }: CityListProps) {
   const [searchQuery, setSearchQuery] = useState("");
+  const [continent, setContinent] = useState(ALL_CONTINENTS);
   const [sortOption, setSortOption] = useState<SortOption>("default");
 
+  const continents = getContinents(cities);
   const visibleCities = sortCities(
-    filterCitiesByName(cities, searchQuery),
+    filterCities(cities, searchQuery, continent),
     sortOption,
   );
 
@@ -33,6 +41,20 @@ export default function CityList({ cities }: CityListProps) {
             onChange={(event) => setSearchQuery(event.target.value)}
             placeholder="np. Barcelona"
           />
+        </label>
+        <label>
+          Kontynent
+          <select
+            value={continent}
+            onChange={(event) => setContinent(event.target.value)}
+          >
+            <option value={ALL_CONTINENTS}>Wszystkie</option>
+            {continents.map((continentName) => (
+              <option key={continentName} value={continentName}>
+                {continentName}
+              </option>
+            ))}
+          </select>
         </label>
         <label>
           Sortuj
@@ -60,7 +82,8 @@ export default function CityList({ cities }: CityListProps) {
         </ul>
       ) : (
         <p className="empty-message">
-          Żadne miasto nie pasuje do wyszukiwania. Spróbuj wpisać inną nazwę.
+          Żadne miasto nie pasuje do wybranych kryteriów. Zmień nazwę albo
+          kontynent.
         </p>
       )}
     </>
