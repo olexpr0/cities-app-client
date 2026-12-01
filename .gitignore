@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# editor tools
+.impeccable/
+.claude/
+graphify-out/
+CLAUDE.md
+AGENTS.md
