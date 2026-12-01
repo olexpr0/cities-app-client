@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Barcelona",
+    "slug": "barcelona",
+    "country": "Hiszpania",
+    "continent": "Europa",
+    "dailyCost": 450,
+    "description": "Stolica Katalonii nad Morzem Śródziemnym. Warto zobaczyć Sagradę Familię i Park Güell zaprojektowane przez Antoniego Gaudíego, a wieczorem przejść się po Dzielnicy Gotyckiej."
+  },
+  {
+    "id": 2,
+    "name": "Rzym",
+    "slug": "rzym",
+    "country": "Włochy",
+    "continent": "Europa",
+    "dailyCost": 420,
+    "description": "Koloseum i Forum Romanum leżą obok siebie, więc łatwo zobaczyć je jednego dnia. Na Watykan z Muzeami Watykańskimi i Kaplicą Sykstyńską lepiej zarezerwować osobny dzień."
+  },
+  {
+    "id": 3,
+    "name": "Paryż",
+    "slug": "paryz",
+    "country": "Francja",
+    "continent": "Europa",
+    "dailyCost": 600,
+    "description": "Poza wieżą Eiffla i Luwrem warto wejść na wzgórze Montmartre, skąd widać prawie całe miasto. Bilety do Luwru najlepiej kupić przez internet, bo kolejki do kas są długie."
+  },
+  {
+    "id": 4,
+    "name": "Lizbona",
+    "slug": "lizbona",
+    "country": "Portugalia",
+    "continent": "Europa",
+    "dailyCost": 380,
+    "description": "Miasto leży na wzgórzach nad ujściem Tagu, a przez stromą dzielnicę Alfama jeździ zabytkowy tramwaj nr 28. W Belém można zobaczyć wieżę obronną i zjeść pastéis de nata z cukierni, która piecze je od 1837 roku."
+  },
+  {
+    "id": 5,
+    "name": "Praga",
+    "slug": "praga",
+    "country": "Czechy",
+    "continent": "Europa",
+    "dailyCost": 320,
+    "description": "Most Karola łączy Stare Miasto z Małą Straną, nad którą stoi Zamek Praski z katedrą św. Wita. Na Rynku Staromiejskim co pełną godzinę poruszają się figurki na zegarze astronomicznym Orloj."
+  },
+  {
+    "id": 6,
+    "name": "Kraków",
+    "slug": "krakow",
+    "country": "Polska",
+    "continent": "Europa",
+    "dailyCost": 250,
+    "description": "Na Rynku Głównym stoją Sukiennice i Kościół Mariacki, z którego wieży co godzinę grany jest hejnał. Z Rynku można dojść pieszo na Wawel i na Kazimierz, gdzie wieczorem jest najwięcej otwartych lokali."
+  },
+  {
+    "id": 7,
+    "name": "Amsterdam",
+    "slug": "amsterdam",
+    "country": "Holandia",
+    "continent": "Europa",
+    "dailyCost": 580,
+    "description": "Centrum przecinają kanały, które najlepiej oglądać z łodzi. Warto odwiedzić Rijksmuseum z obrazami Rembrandta i Dom Anny Frank, ale bilety do niego trzeba kupić z wyprzedzeniem."
+  },
+  {
+    "id": 8,
+    "name": "Wiedeń",
+    "slug": "wieden",
+    "country": "Austria",
+    "continent": "Europa",
+    "dailyCost": 480,
+    "description": "Dawna stolica Habsburgów z pałacem Schönbrunn i katedrą św. Szczepana. Między zwiedzaniem dobrze jest usiąść w starej kawiarni i zamówić tort Sachera."
+  },
+  {
+    "id": 9,
+    "name": "Tokio",
+    "slug": "tokio",
+    "country": "Japonia",
+    "continent": "Azja",
+    "dailyCost": 520,
+    "description": "Nowoczesne dzielnice, takie jak Shibuya i Shinjuku, są niedaleko starych świątyń, np. Sensō-ji w Asakusie. Metro jest punktualne i dojeżdża prawie wszędzie."
+  },
+  {
+    "id": 10,
+    "name": "Bangkok",
+    "slug": "bangkok",
+    "country": "Tajlandia",
+    "continent": "Azja",
+    "dailyCost": 220,
+    "description": "Stolica Tajlandii znana z buddyjskich świątyń, m.in. Wat Pho z posągiem leżącego Buddy i Wat Arun nad rzeką Chao Phraya. Jedzenie z ulicznych straganów jest tanie i bardzo dobre."
+  },
+  {
+    "id": 11,
+    "name": "Singapur",
+    "slug": "singapur",
+    "country": "Singapur",
+    "continent": "Azja",
+    "dailyCost": 550,
+    "description": "Miasto-państwo na południowym krańcu Półwyspu Malajskiego. Najwięcej turystów odwiedza ogrody Gardens by the Bay, a tanio zjeść można w hawker centres, czyli halach z budkami z jedzeniem."
+  },
+  {
+    "id": 12,
+    "name": "Hanoi",
+    "slug": "hanoi",
+    "country": "Wietnam",
+    "continent": "Azja",
+    "dailyCost": 160,
+    "description": "Stolica Wietnamu z ciasną starówką, po której jeździ mnóstwo skuterów. Warto obejść jezioro Hoàn Kiếm i spróbować zupy pho, a z miasta łatwo zorganizować wycieczkę do zatoki Ha Long."
+  },
+  {
+    "id": 13,
+    "name": "Nowy Jork",
+    "slug": "nowy-jork",
+    "country": "Stany Zjednoczone",
+    "continent": "Ameryka Północna",
+    "dailyCost": 900,
+    "description": "Na Manhattanie są Central Park i Times Square, a z tarasu Empire State Building widać całe miasto. Do Statui Wolności płynie się promem z Battery Park."
+  },
+  {
+    "id": 14,
+    "name": "Los Angeles",
+    "slug": "los-angeles",
+    "country": "Stany Zjednoczone",
+    "continent": "Ameryka Północna",
+    "dailyCost": 800,
+    "description": "Miasto jest bardzo rozległe i bez samochodu trudno się po nim poruszać. Turyści jeżdżą zwykle na Hollywood Boulevard i na plażę w Santa Monica, a z Griffith Observatory dobrze widać napis Hollywood."
+  },
+  {
+    "id": 15,
+    "name": "Vancouver",
+    "slug": "vancouver",
+    "country": "Kanada",
+    "continent": "Ameryka Północna",
+    "dailyCost": 650,
+    "description": "Miasto na zachodnim wybrzeżu Kanady, z górami tuż za centrum. Stanley Park można objechać rowerem wzdłuż nabrzeża, a zimą w niecałą godzinę dojeżdża się na stoki narciarskie."
+  },
+  {
+    "id": 16,
+    "name": "Rio de Janeiro",
+    "slug": "rio-de-janeiro",
+    "country": "Brazylia",
+    "continent": "Ameryka Południowa",
+    "dailyCost": 300,
+    "description": "Plaże Copacabana i Ipanema są w samym mieście. Na wzgórze Corcovado z posągiem Chrystusa Odkupiciela wjeżdża się pociągiem zębatym, a na Głowę Cukru kolejką linową."
+  },
+  {
+    "id": 17,
+    "name": "Buenos Aires",
+    "slug": "buenos-aires",
+    "country": "Argentyna",
+    "continent": "Ameryka Południowa",
+    "dailyCost": 280,
+    "description": "Stolica Argentyny, w której wieczorami tańczy się tango w milongach i na ulicach. Warto zobaczyć kolorową dzielnicę La Boca i cmentarz Recoleta, a na kolację zamówić argentyński stek."
+  },
+  {
+    "id": 18,
+    "name": "Kapsztad",
+    "slug": "kapsztad",
+    "country": "Republika Południowej Afryki",
+    "continent": "Afryka",
+    "dailyCost": 330,
+    "description": "Nad miastem wznosi się płaska Góra Stołowa, na którą można wjechać kolejką albo wejść pieszo. Niedaleko jest Przylądek Dobrej Nadziei i plaża Boulders z kolonią pingwinów."
+  },
+  {
+    "id": 19,
+    "name": "Marrakesz",
+    "slug": "marrakesz",
+    "country": "Maroko",
+    "continent": "Afryka",
+    "dailyCost": 230,
+    "description": "Centrum miasta to plac Dżamaa al-Fana, na którym wieczorem rozstawiają się stragany z jedzeniem. Obok zaczynają się souki, czyli kręte uliczki z targami, w których łatwo się zgubić."
+  },
+  {
+    "id": 20,
+    "name": "Sydney",
+    "slug": "sydney",
+    "country": "Australia",
+    "continent": "Australia i Oceania",
+    "dailyCost": 700,
+    "description": "Najbardziej znane miejsca to gmach opery i most Harbour Bridge nad zatoką. Z centrum autobusem dojedzie się na plażę Bondi, gdzie można popływać albo posurfować."
+  }
+]
