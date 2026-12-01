@@ -1,10 +1,9 @@
 import Link from "next/link";
 import cities from "@/data/cities.json";
+import { sortCities } from "@/lib/cities";
 
 export default function HomePage() {
-  const cheapestCities = cities
-    .toSorted((a, b) => a.dailyCost - b.dailyCost)
-    .slice(0, 5);
+  const cheapestCities = sortCities(cities, "cost-asc").slice(0, 5);
 
   return (
     <section className="home">

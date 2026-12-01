@@ -182,7 +182,8 @@ main {
   font-weight: 600;
 }
 
-.filters input {
+.filters input,
+.filters select {
   padding: 10px 12px;
   border: 1px solid #b8c4ce;
   border-radius: 4px;
@@ -192,7 +193,8 @@ main {
   background: #fff;
 }
 
-.filters input:focus-visible {
+.filters input:focus-visible,
+.filters select:focus-visible {
   outline: 3px solid var(--sun);
   outline-offset: 1px;
 }
