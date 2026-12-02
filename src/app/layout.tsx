@@ -3,6 +3,7 @@ import { Archivo } from "next/font/google";
 import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import "./globals.css";
+import "./cities.css";
 
 const archivo = Archivo({
   subsets: ["latin", "latin-ext"],

@@ -19,12 +19,21 @@ export default function CityList({ cities }: CityListProps) {
   const [searchQuery, setSearchQuery] = useState("");
   const [continent, setContinent] = useState(ALL_CONTINENTS);
   const [sortOption, setSortOption] = useState<SortOption>("default");
+  const [favoriteCityIds, setFavoriteCityIds] = useState<number[]>([]);
 
   const continents = getContinents(cities);
   const visibleCities = sortCities(
     filterCities(cities, searchQuery, continent),
     sortOption,
   );
+
+  function toggleFavorite(cityId: number) {
+    setFavoriteCityIds((currentIds) =>
+      currentIds.includes(cityId)
+        ? currentIds.filter((id) => id !== cityId)
+        : [...currentIds, cityId],
+    );
+  }
 
   return (
     <>
@@ -72,11 +81,19 @@ export default function CityList({ cities }: CityListProps) {
         </label>
       </form>
 
+      <p className="favorites-count" aria-live="polite">
+        Ulubione miasta: <strong>{favoriteCityIds.length}</strong>
+      </p>
+
       {visibleCities.length > 0 ? (
         <ul className="city-list">
           {visibleCities.map((city) => (
             <li key={city.id}>
-              <CityCard city={city} />
+              <CityCard
+                city={city}
+                isFavorite={favoriteCityIds.includes(city.id)}
+                onToggleFavorite={toggleFavorite}
+              />
             </li>
           ))}
         </ul>
